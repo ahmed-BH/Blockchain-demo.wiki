@@ -1,4 +1,4 @@
-# The Blockchain-algorithm
+## The Blockchain-algorithm
 1. New transaction data as well as new blocks are forwarded to all nodes.
 2. Each node collects new transaction data in an inbox and selects them for processing.
 3. Each node processes new blocks immediately with highest priority.
@@ -12,4 +12,69 @@ of its hash puzzle and by verifying all its containing transaction data for form
 10. If a newly arrived block has been identified as valid, the node removes those transactions that are contained in the new block from its own inbox and starts with processing transaction data and the creation of a new block.
 11. If a block that was added to the blockchain-data-structure is identified as invalid or useless later on, that block as well as all its subsequent blocks will be removed from the blockchain-data-structure and their transactions will be added to the inbox to be processed again.
 12. The node whose block was accepted will receive the fees for all transactions contained in the block as reward.
-13. If a block is removed from the blockchain-data-structure, then the reward for adding it is withdrawn from the node that initially received it
+13. If a block is removed from the blockchain-data-structure, then the reward for adding it is withdrawn from the node that initially received it.
+
+***
+## Things to consider when designing the blockchain
+* **Privacy:**
+Details of all transactions in the blockchain that were made such as assets, implied accounts, date when the transaction was made.. are all visible to everyone. This is necessary in order to verify ownership and validate new transactions, but still, this level of privacy can cause problems in certain applications.
+
+* **Security:**
+The Blockchain uses asymmetric cryptography to identify accounts and to authorize transactions. In fact account numbers are public cryptographic keys.
+Only with the corresponding private key, one can access the associated property or transfer it from one account to another.
+The private key is the only security measurement that authorizes the lawful owner.
+As a result, losing the private key means breaking the account's security.
+
+* **Scalability and costs:**
+The blockchain makes writing data or adding blocks to its history costly, by requiring a solution for a hash puzzle, in order to prevent untrusted nodes from manipulating it Solving the hash puzzle is computationally expensive.
+
+***
+## Choosing the right blockchain
+There are two things to choose from :
+
+    • Transparency vs Privacy
+    • Security vs Speed
+
+Choosing _transparency_ or _privacy_ is actually deciding to whom to grant read access.
+Granting read access and creating new transactions to all peers or restricting it to a group of nodes.
+So 2 type of the blockchain :
+
+    • Public blockchain
+    • Private blockchain
+
+Choosing _security_ or _speed_ is to decide to whom to grant the write access.
+Granting the right to create new blocks to everyone but making the proof of work expensive or restricting the rigth to add new blocks to trusted preselected group and making the proof of work less-expensive.
+So 2 type of the blockchain :
+
+    • Permissionless blockchain
+    • Permissioned blockchain
+
+As a result, we have 4 types of the blockchain: 
+
+    • Public & Permissionless blockchain
+    • Private & Permissionless blockchain
+    • Public & Permissioned blockchain
+    • Private & Permissioned blockchain
+
+
+*** 
+## Choosing an application
+The blockchain is a purely distributed peer-to-peer data store, with following properties:
+
+    1. Immutable
+    2. Append-only
+    3. Ordered
+    4. Time-stamped
+    5. Open and transp
+    6. Secure 
+    7. Eventually consistent 
+
+Based on these properties, we can come up with the following generic use cases or applications:
+
+    • Proof of existence
+    • Proof of nonexistence 
+    • Proof of time 
+    • Proof of order 
+    • Proof of identity 
+    • Proof of authorship 
+    • Proof of ownership
