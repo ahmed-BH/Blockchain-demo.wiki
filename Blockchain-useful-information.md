@@ -6,9 +6,8 @@
 3. Digital signatures: The goal is to ensure that only the owner of an account can transfer the property associated  with it to other accounts. 
 
 4. Merkle tree: It's is a tree in which every leaf node is labeled with the hash of a data block, and every non-leaf node is labeled with the cryptographic hash of the labels of its child nodes. Hash trees allow efficient and secure verification of the contents of large data structures.
-![](https://en.wikipedia.org/wiki/Merkle_tree#/media/File:Hash_Tree.svg)
+<img src="https://en.wikipedia.org/wiki/Merkle_tree#/media/File:Hash_Tree.svg"/>
 
-3. 
 ## The Blockchain-algorithm
 1. New transaction data as well as new blocks are forwarded to all nodes.
 2. Each node collects new transaction data in an inbox and selects them for processing.
