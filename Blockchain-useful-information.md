@@ -1,7 +1,27 @@
+## Introduction
+There  are  many  ways  to  implement  software  systems.  However,  one  of  the  fundamental decisions when implementing a system concerns its architecture, the way in which its components are organized and related to one another. 
+
+The two major architectural approaches for software systems are centralized and distributed.1In centralized software systems, the components are located around and connected with one central component. In contrast, the components of distributed systems form a network of connected components without having any central element of coordination or control.
+
+### Pros and cons of distributed systems
+
+## Pros
+• Higher computing power
+• Cost reduction
+• Higher reliability
+• Ability to grow naturally
+
+## Cons
+• Coordination overhead
+• Communication overhead
+• Dependency on networks
+• Higher program complexity
+• Security issues
+
 ## Why Blockchain
 When designing a software system, one can choose which architectural style will be used. The architectural decision can be done independently from the functional aspects of the application layer.  As  a  result,  one  can  create  distributed  as  well  as  centralized  systems  with identical functionality on the application layer.
 
-Each  of  the  two major architectural  concepts (central and distributed)  has  its  own  advantages  and  disadvantages  and  their  own  specific  way  of  doing  things.  Choosing  a  specific  architecture  has  consequences  on  how  you  will  achieve  the  functional  and nonfunctional  aspects  of  a  system.  In  particular,  both  architectural  concepts  have very different approaches to ensure integrity. And this is the point where the blockchain enters the picture. The blockchain is a tool for achieving integrity in distributed software systems. Hence, it can be seen as a tool to achieve a nonfunctional aspect of the implementation layer.
+Each  of  the  two major architectural  concepts (central and distributed)  has  its  own  advantages  and  disadvantages  and  their  own  specific  way  of  doing  things.  Choosing  a  specific  architecture  has  consequences  on  how  you  will  achieve  the  functional  and nonfunctional  aspects  of  a  system.  In  particular,  both  architectural  concepts  have very different approaches to ensure integrity. And this is the point where the blockchain enters the picture. The blockchain is a tool for achieving integrity in distributed software systems, partically the peer-to-peer systems as all node are  equal  concerning  their  rights  and  roles.
  
 ## Base  technologies
 1. Hashing: Its goal is to determine whether data (e.g., a file or transaction data) was changed after a certain date or after sending it to someone or after it was stored in a database.
