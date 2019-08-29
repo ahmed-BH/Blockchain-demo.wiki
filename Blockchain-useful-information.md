@@ -12,11 +12,11 @@ The two major architectural approaches for software systems are centralized and 
 - Ability to grow naturally
 
 ### Cons
-• Coordination overhead
-• Communication overhead
-• Dependency on networks
-• Higher program complexity
-• Security issues
+- Coordination overhead
+- Communication overhead
+- Dependency on networks
+- Higher program complexity
+- Security issues
 
 ## Why Blockchain
 When designing a software system, one can choose which architectural style will be used. The architectural decision can be done independently from the functional aspects of the application layer.  As  a  result,  one  can  create  distributed  as  well  as  centralized  systems  with identical functionality on the application layer.
