@@ -6,10 +6,10 @@ The two major architectural approaches for software systems are centralized and 
 ## Pros and cons of distributed systems
 
 ### Pros
-• Higher computing power
-• Cost reduction
-• Higher reliability
-• Ability to grow naturally
+- Higher computing power
+- Cost reduction
+- Higher reliability
+- Ability to grow naturally
 
 ### Cons
 • Coordination overhead
