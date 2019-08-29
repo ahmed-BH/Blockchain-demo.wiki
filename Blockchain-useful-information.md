@@ -3,15 +3,15 @@ There  are  many  ways  to  implement  software  systems.  However,  one  of  th
 
 The two major architectural approaches for software systems are centralized and distributed.1In centralized software systems, the components are located around and connected with one central component. In contrast, the components of distributed systems form a network of connected components without having any central element of coordination or control.
 
-### Pros and cons of distributed systems
+## Pros and cons of distributed systems
 
-## Pros
+### Pros
 • Higher computing power
 • Cost reduction
 • Higher reliability
 • Ability to grow naturally
 
-## Cons
+### Cons
 • Coordination overhead
 • Communication overhead
 • Dependency on networks
